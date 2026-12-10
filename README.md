@@ -99,6 +99,16 @@ Java·Spring Boot·MariaDB·Kafka·Garage S3와 웹을 연결하고, Jenkins·Gi
 
 [포트폴리오](https://devdooly.github.io/devdooly-platform-lab/) · [기술 문서](https://devdooly.github.io/devdooly-platform-lab/handbook/) · [소스·현재 범위](https://github.com/DevDooly/devdooly-platform-lab) · [별도 VM CI/CD 기록](https://github.com/DevDooly/devdooly-platform-lab-vm-cicd)
 
+### 협업 프로젝트 기술 아카이브 · scroll-capture-summary-tech
+
+**다중 장치 작업 실행 제어, 인계 기록 동시성 처리, 로컬 LLM 진단 검증 기록**
+
+비공개 협업 프로젝트(`scroll-capture-summary`)에서 직접 구현·개선한 백엔드·자동화 설계만 별도로 정리한 기술 문서 저장소입니다. Windows 호스트 가용 메모리 기반 병렬 실행 제어, Python·SQLite 낙관적 동시성(버전 대조·단일 트랜잭션 이력 기록), 관측된 원인 후보로 로컬 LLM 응답 스키마와 수신 검증을 제한하는 구조를 다룹니다.
+
+비공개 원본 코드는 포함하지 않고, 설계 의도·테스트 검증 범위·Mermaid 아키텍처 흐름을 중심으로 공개합니다.
+
+[기여 사례 정리](https://github.com/DevDooly/scroll-capture-summary-tech) · [아키텍처·흐름도](https://github.com/DevDooly/scroll-capture-summary-tech/blob/main/architecture.md)
+
 ### 추가로 만든 도구와 실험
 
 AI 개발을 위한 도구와 함께 살펴볼 수 있는 개인 앱·실험도 모았습니다.
@@ -118,7 +128,7 @@ AI 개발을 위한 도구와 함께 살펴볼 수 있는 개인 앱·실험도 
 
 ### 함께 보는 저장소와 기술 기록
 
-[Spring Boot 멀티 모듈 템플릿](https://github.com/DevDooly/spring-skeleton) · [nasdaq-is-god](https://github.com/DevDooly/nasdaq-is-god) · [TIL 기술 위키](https://devdooly.github.io/TIL/) · [전체 공개 저장소](https://github.com/DevDooly?tab=repositories)
+[협업 프로젝트 기술 아카이브](https://github.com/DevDooly/scroll-capture-summary-tech) · [Spring Boot 멀티 모듈 템플릿](https://github.com/DevDooly/spring-skeleton) · [nasdaq-is-god](https://github.com/DevDooly/nasdaq-is-god) · [TIL 기술 위키](https://devdooly.github.io/TIL/) · [전체 공개 저장소](https://github.com/DevDooly?tab=repositories)
 
 <p align="center">
   <a href="#user-content-개발-역량">개발 역량으로 ↑</a>
