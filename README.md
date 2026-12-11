@@ -1,139 +1,114 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="DevDooly — 백엔드와 데이터 플랫폼, AI를 활용한 개발" />
+  <img src="./assets/profile-banner.svg" width="100%" alt="DevDooly — 11년차 백엔드 · 데이터 플랫폼 · AI 자동화 엔지니어" />
 </p>
 
 <p align="center">
-  <a href="#user-content-개발-역량"><strong>개발 역량</strong></a>
+  <a href="#user-content-핵심-역량"><strong>핵심 역량</strong></a>
   &nbsp; · &nbsp;
-  <a href="#user-content-ai와-함께-진행한-프로젝트"><strong>AI 프로젝트</strong></a>
+  <a href="#user-content-대표-아키텍처-포트폴리오"><strong>아키텍처 포트폴리오</strong></a>
   &nbsp; · &nbsp;
-  <a href="https://devdooly.github.io/TIL/AI/MCP_Selection_Guide/"><strong>MCP 가이드</strong></a>
+  <a href="#user-content-기술-위키-til-하이라이트"><strong>기술 위키 (TIL)</strong></a>
   &nbsp; · &nbsp;
-  <a href="https://devdooly.github.io/TIL/"><strong>기술 위키</strong></a>
+  <a href="#user-content-ai와-함께-만든-서비스도구"><strong>AI 서비스·도구</strong></a>
   &nbsp; · &nbsp;
-  <a href="mailto:sunhongyi@gmail.com"><strong>이메일</strong></a>
+  <a href="https://github.com/DevDooly"><strong>GitHub</strong></a>
 </p>
 
-Java·Spring Boot 기반 서비스와 데이터 파이프라인을 개발하는 **DevDooly**입니다. Kubernetes·MinIO 환경을 운영하며, Helm 차트 작성과 배포, Kafka 오류 분석과 개선을 함께 담당합니다.
+## 소개
 
-업무에서 다룬 기술과 문제 해결 경험은 **개발 역량**에, AI와 함께 만든 앱·웹 서비스·개발 도구는 **AI 프로젝트**에 모았습니다.
+**11년차 백엔드 · 데이터 플랫폼 엔지니어 DevDooly**입니다.  
+Java·Spring Boot 기반 대용량 제조 데이터 ETL 서비스 개발부터 Hadoop·Iceberg·Trino·Kafka 데이터 플랫폼 고도화, Kubernetes·MinIO·Argo CD 기반 클라우드 네이티브 전환·운영까지 엔드투엔드로 경험했습니다.
 
-## 개발 역량
+최근에는 **분산 워크플로우 오케스트레이션(Temporal·n8n)**, **로컬 LLM 기반 진단·코드 개선 파이프라인**, **검증 가능한 장애 복구 아키텍처**를 설계하고, 실무와 실험에서 확인한 근거를 코드와 기술 위키(`TIL`)로 체계화하고 있습니다.
 
-### 서비스 개발·데이터 처리·운영
+---
 
-| 경험 범위 | 다루는 기술과 역할 |
+## 핵심 역량
+
+### 기술 스택 및 오너십 범위
+
+| 영역 | 주요 기술 | 실무·아키텍처 오너십 |
+| :--- | :--- | :--- |
+| **Backend & JVM** | Java 21 · Spring Boot 3 · Jdbi · Reactor · Python · FastAPI | 센서·제조 데이터 ETL API 설계, Java 8→21 전환 및 Virtual Thread pinning 해결, 낙관적 동시성 제어 |
+| **Data & Messaging** | Kafka (KRaft) · Hadoop 3 · Hive · Tez · Trino · Iceberg · Spark · Airflow | Kafka 버그·파티셔너 분석 및 KRaft 전환, Hadoop 2→3 마이그레이션, Hive/ORC→Iceberg/Parquet 파이프라인 확장 |
+| **Cloud Native & Ops** | Kubernetes · Helm · MinIO · Docker · Jenkins · Argo CD · Traefik · Ansible | K8s·MinIO 전환 운영, Spring Boot Helm 차트 작성·배포, 폐쇄망 Harbor·Longhorn·EFK 구축, GitOps 파이프라인 |
+| **AI & Automation** | Temporal · n8n · Ollama · LLM Guardrails · MCP · GitHub Actions | 분산 ML/LLM 워크플로우 제어, 호스트 메모리 기반 실행 제어(Admission Gate), LLM 출력 스키마·허용목록 이중 검증 |
+
+### 실무 엔지니어링 하이라이트 (PAR 요약)
+
+- **JVM 현대화 및 동시성 안정화**: Java 8 기반 레거시 ETL 서비스를 Java 21로 전환하는 과정에서 Virtual Thread 적용 시 발생한 pinning 이슈를 원인 분석·해결해 안정적인 처리 구조를 확보했습니다.
+- **데이터 플랫폼 전환 및 처리 효율화**: Hadoop 2→3 패키지 빌드(Bigtop)·Ansible 배포로 운영 클러스터 마이그레이션을 수행하고, MapReduce→Tez 전환, Presto→Trino 전환, Kafka KRaft 적용(ZooKeeper 제거), Hive/ORC→Iceberg/Parquet·Spark Compaction 확장을 이끌었습니다.
+- **클라우드 네이티브 전환 및 GitOps 운영**: 기존 환경의 Kubernetes·MinIO 전환 이후 Spring Boot 서비스의 Helm 차트 작성, Jenkins CI·Argo CD CD 파이프라인 구성, 폐쇄망 Harbor·Longhorn·EFK 검증과 운영을 담당하고 있습니다.
+- **LLM 기반 레거시·알고리즘 개선**: 제조 수율 관련 수학 연산 로직을 LLM과 함께 분석해 시간복잡도를 낮추고, 레거시 시간 동기화 오류 수정 및 프로젝트 구조·코딩 스타일 표준화를 수행했습니다.
+
+---
+
+## 대표 아키텍처 포트폴리오
+
+실무에서 다룬 분산 처리·복구·자동화 문제를 **독립 재현 가능한 환경과 검증 근거**로 정리한 대표 기술 저장소입니다.
+
+### 1. Platform Lab · 데이터 처리, GitOps, 스토리지 복구 검증 Lab
+
+> 회사 코드·데이터를 사용하지 않고 합성 센서 데이터로 장애·재전달·복구·배포 과정을 재현하고 실행 근거를 공개하는 개인 플랫폼 Lab입니다.
+
+| 검증 사례 | 핵심 아키텍처 및 검증 내용 |
 | :--- | :--- |
-| **백엔드 실무** | Java 21 · Spring Boot · Jdbi · Kafka · SQL |
-| **배포와 운영** | Kubernetes · Helm · Jenkins · Argo CD · MinIO · Docker · Linux · Ansible |
-| **데이터 플랫폼** | Hadoop · Hive · Tez · Trino · Iceberg · Spark · Airflow |
-| **개인 프로젝트** | Python · FastAPI · Kotlin · Android · TypeScript |
+| **[Kafka 재전달 및 정합성](https://devdooly.github.io/devdooly-platform-lab/cases/kafka-redelivery/)** | ACK · DB commit · offset commit 구간별 중단 시 재전달 동작과 결과 대조 |
+| **[CI/CD · GitOps 실패 차단 및 롤백](https://devdooly.github.io/devdooly-platform-lab/cases/cicd-delivery/)** | Jenkins · GitHub Actions 검증 → 이미지 게시 → Argo CD 배포, 실패 차단 및 이전 이미지 복구 확인 |
+| **[MariaDB · Garage S3 복구](https://devdooly.github.io/devdooly-platform-lab/cases/storage-recovery/)** | DB 처리 완료와 결과 파일 무결성 검증을 분리해 중단·손상 이후 재개 조건 검증 |
+| **[Iceberg 스냅샷 만료](https://github.com/DevDooly/devdooly-platform-lab/blob/main/docs/evidence/cloud-iceberg-expiration/README.md)** | 격리 환경에서 스냅샷 만료 전후 객체 수 변화와 태그·공유 파일 보존 확인 |
 
-### 업무에 AI를 적용한 경험
+[포트폴리오 사이트](https://devdooly.github.io/devdooly-platform-lab/) · [아키텍처 핸드북](https://devdooly.github.io/devdooly-platform-lab/handbook/) · [저장소](https://github.com/DevDooly/devdooly-platform-lab) · [별도 VM CI/CD 기록](https://github.com/DevDooly/devdooly-platform-lab-vm-cicd)
 
-- **알고리즘 개선** — 반도체 수율 개선을 위한 수학 연산 로직을 LLM으로 분석하고 시간복잡도를 낮췄습니다.
-- **레거시 오류 수정** — 시간 동기화와 관련된 오류를 발견하고 수정했습니다.
-- **코드 정비** — 프로젝트 구조를 개선하고 코딩 스타일과 구현 방식을 일관되게 정리했습니다.
+---
 
-[LLM을 활용한 레거시 개선 기록](https://devdooly.github.io/TIL/LLM_Development/Legacy_Code_Improvement/) · [Kafka Producer 파티셔너 이슈](https://devdooly.github.io/TIL/Infrastructure/MessageBroker/Kafka/Producer_Partitioner_Issue/) · [MinIO 버전 보존과 객체 삭제](https://devdooly.github.io/TIL/Infrastructure/MinIO/MinIO_Versioning_Deletion_Issue/)
+### 2. 협업 프로젝트 기술 아카이브 · `scroll-capture-summary-tech`
 
-### 설계와 검증 과정을 설명하는 개인 Lab
+> 비공개 협업 프로젝트에서 **본인이 직접 설계·구현한 분산 오케스트레이션·ML 런타임·협업 원장 아키텍처**만 분리해 정리한 독립 기술 포트폴리오입니다. (Python `diagrams` 아키텍처 이미지 5종 + Mermaid 시퀀스 포함)
 
-회사 코드·데이터를 사용하지 않는 개인 프로젝트입니다. 합성 센서 데이터로 처리·배포·복구 과정을 재현하고, 선택한 기술과 실패 이후의 동작을 설명합니다.
+- **분산 워크플로우 오케스트레이션 (Temporal + PostgreSQL + FastAPI + Traefik + n8n)**: 인증 웹훅(`HTTP 202`) 비동기 접수, 메인 PC 타임아웃 시 서브 워커 1회 자동 폴백, 패널 해시 기반 멱등 평가 원장 및 `/webhook/*`·관리자 경로 사설망 분리 설계
+- **AI/ML 런타임 및 Windows 메모리 가드**: 무거운 ML 의존성 로드 전 호스트 가용 메모리와 관측 시각 신선도를 검사해 실행 보류·병렬 수 상한을 제어하는 Admission Gate, 시계열 인과성 리플레이, 무중단 모델 핫스왑 구현
+- **로컬 Ollama LLM 근거 기반 진단**: 실행 중 실제 관측된 원인 후보로 동적 JSON 스키마를 생성하고, 응답 수신 후 허용 목록 2차 검증으로 목록 밖 환각 원인을 차단
+- **다중 장치 SQLite 협업 원장 & 보안 릴레이**: 버전 대조 기반 낙관적 동시성 제어(`409 Conflict`)와 현재 상태·변경 이력의 단일 트랜잭션 커밋, Docker 내부 격리 네트워크(`internal: true`, `cap_drop: ALL`) 및 Cloudflare Worker Service Binding 인증 중계
 
-| 사례 | 설명하는 내용 |
+[전체 아키텍처 & 기술 스택 표](https://github.com/DevDooly/scroll-capture-summary-tech) · [Part 1. 분산 오케스트레이션](https://github.com/DevDooly/scroll-capture-summary-tech/blob/main/docs/01-distributed-orchestration.md) · [Part 2. ML·LLM 파이프라인](https://github.com/DevDooly/scroll-capture-summary-tech/blob/main/docs/02-ml-llm-pipeline.md) · [Part 3. 협업 원장·릴레이](https://github.com/DevDooly/scroll-capture-summary-tech/blob/main/docs/03-collaboration-relay.md)
+
+---
+
+## 기술 위키 (TIL) 하이라이트
+
+실무 트러블슈팅, 데이터 파이프라인 설계, Java/Spring 심화, AI 엔지니어링 방법론을 **270편 이상의 문서**로 지속 정리하고 있습니다.
+
+| 분야 | 대표 기술 문서 |
 | :--- | :--- |
-| **[Kafka 재전달](https://devdooly.github.io/devdooly-platform-lab/cases/kafka-redelivery/)** | ACK·DB commit·offset commit 사이의 중단과 재전달 이후 결과를 대조합니다. |
-| **[CI/CD·GitOps](https://devdooly.github.io/devdooly-platform-lab/cases/cicd-delivery/)** | Jenkins·Actions 검증부터 이미지 게시·Argo CD 배포까지 연결하고, 실패 차단과 이전 이미지 복귀를 확인합니다. |
-| **[MariaDB·Garage S3 복구](https://devdooly.github.io/devdooly-platform-lab/cases/storage-recovery/)** | DB 처리 완료와 결과 파일의 전체 검증을 나누고, 중단·손상 이후의 재개 조건을 확인합니다. |
+| **Data Platform** | [Avro · Spark · Iceberg · Trino 파이프라인 5부작](https://devdooly.github.io/TIL/Data/Avro_Spark_Iceberg_Trino_Pipeline_Plan/) · [Iceberg 스냅샷 만료 실습](https://devdooly.github.io/TIL/Data/Iceberg_Snapshot_Expiration_Lab/) |
+| **Messaging & Infra** | [Kafka DLQ 구현 가이드](https://devdooly.github.io/TIL/Infrastructure/MessageBroker/Kafka/Kafka_DLQ_Guide/) · [Kafka Producer 파티셔너 이슈](https://devdooly.github.io/TIL/Infrastructure/MessageBroker/Kafka/Producer_Partitioner_Issue/) · [MinIO 버전 보존과 객체 삭제](https://devdooly.github.io/TIL/Infrastructure/MinIO/MinIO_Versioning_Deletion_Issue/) · [Synthetic Canary 모니터링](https://devdooly.github.io/TIL/Infrastructure/Synthetic_Canary_Monitoring/) |
+| **Java & Reactive** | [Reactor `publishOn` vs `subscribeOn` 동작 비교](https://devdooly.github.io/TIL/Language/Java/SpringBoot/Web/Reactor_PublishOn_vs_SubscribeOn/) · [Java `jenv`와 JEP 정리](https://devdooly.github.io/TIL/Language/Java/Jenv_and_JEP_Guide/) |
+| **AI Engineering** | [상황별 MCP 선택·연결 가이드](https://devdooly.github.io/TIL/AI/MCP_Selection_Guide/) · [LLM 활용 레거시 코드 개선](https://devdooly.github.io/TIL/LLM_Development/Legacy_Code_Improvement/) · [Local LLM 다중 API 키 병렬 실행](https://devdooly.github.io/TIL/AI/Local_LLM_Multi_Key_Parallel_Execution_Guide/) · [IntelliJ ACP 사내 LLM 연동](https://devdooly.github.io/TIL/AI/IntelliJ_ACP_and_Internal_LLM_Integration_Guide/) |
 
-[기술을 이해하고 수정하는 문서](https://devdooly.github.io/devdooly-platform-lab/handbook/) · [검증 근거 찾아보기](https://devdooly.github.io/devdooly-platform-lab/#evidence)
+[전체 기술 위키 보기 (devdooly.github.io/TIL)](https://devdooly.github.io/TIL/) · [TIL 저장소](https://github.com/DevDooly/TIL)
 
-<details>
-<summary>기존 Lab에서 공개한 처리·관측·복원 기록</summary>
+---
 
-합성 센서 데이터의 처리 결과와 실패 사유를 조회하고, 구현·테스트·배포의 근거를 함께 공개합니다. 아래 링크는 각 실행 당시의 조건과 결과를 담고 있습니다.
+## AI와 함께 만든 서비스·도구
 
-- **데이터 처리와 export** — Java·Spring Boot·MariaDB, Kafka 작업 처리와 결과·실패 파일 export
-- **빌드와 배포 기록** — [같은 소스 검증·이미지 게시, 실패 차단·이전 이미지 복구](https://github.com/DevDooly/devdooly-platform-lab/blob/main/docs/evidence/cicd-gate/README.md)
-- **주기 관측** — [30분 주기·자연 실행 2회](https://github.com/DevDooly/devdooly-platform-lab/blob/main/docs/evidence/kafka-observation/README.md)와 당시 공개 기록을 대조
-- **복원** — MariaDB 논리 복원과 [Kafka·Garage의 격리 PVC 복원](https://github.com/DevDooly/devdooly-platform-lab/blob/main/docs/evidence/runtime-pvc-restore/README.md)
-- **공개 연결** — [내부 게이트웨이 접근 대조](https://github.com/DevDooly/devdooly-platform-lab/blob/main/docs/evidence/public-read-gateway-internal/README.md)와 [표준 CA·SNI TLS, 외부 runner GET·거부 검증](https://github.com/DevDooly/devdooly-platform-lab/blob/main/docs/evidence/public-read-https/README.md)
-- **스냅샷 만료** — [격리 Cloud의 합성 데이터 한 번](https://github.com/DevDooly/devdooly-platform-lab/blob/main/docs/evidence/cloud-iceberg-expiration/README.md)에서 snapshot 4개·전체 객체 25개 → snapshot 3개·전체 객체 23개, tag와 남은 snapshot의 공유 파일 보존
+요구사항 정의·아키텍처 설계·검증 기준을 직접 수립하고 AI 에이전트와 협업해 구현·배포한 개인 프로젝트입니다.
 
-[작업 관측 화면](https://devdooly.github.io/devdooly-platform-lab/#job-observation)과 [스냅샷 전후 비교](https://devdooly.github.io/devdooly-platform-lab/#snapshot-expiration)에서 출처·수집 시각·원래 근거를 함께 확인할 수 있습니다.
+| 프로젝트 | 설명 및 기술 스택 | 공개 링크 |
+| :--- | :--- | :--- |
+| **[Slivue · 슬리뷰](https://github.com/DevDooly/Slivue)** | 화면 전환 없이 가장자리 패널에서 알림 확인·답장하는 Android 앱 (Kotlin · Jetpack Compose · Overlay · AI 작업 지침/스킬 공개) | [릴리스](https://github.com/DevDooly/Slivue/releases) · [개발 문서](https://github.com/DevDooly/Slivue/blob/main/docs/DEVELOPMENT_REFERENCE.md) |
+| **[모임포켓 · Moim-Pocket](https://github.com/DevDooly/moim-pocket)** | 계모임 회비·장부·일정·사진 관리 모바일 웹 (Next.js · TypeScript · Prisma · Cloudflare Workers/D1/R2) | [공개 데모](https://moim-pocket.devdooly.workers.dev) · [스키마](https://github.com/DevDooly/moim-pocket/blob/main/prisma/schema.prisma) |
+| **[llm-dev-cli](https://github.com/DevDooly/llm-dev-cli)** | AI 프로젝트 초기 문서·룰셋 생성, 정적 점검, 체크리스트·로컬 대시보드 CLI (Python · FastAPI) | [저장소](https://github.com/DevDooly/llm-dev-cli) |
+| **[spring-skeleton](https://github.com/DevDooly/spring-skeleton)** | Spring Cloud Gateway JWT 인증 집중화 멀티 모듈 템플릿 (Java · Spring Boot) | [저장소](https://github.com/DevDooly/spring-skeleton) |
+| **[Thumbbridge](https://github.com/DevDooly/Thumbbridge)** | 보조 버튼으로 지정 위치를 터치하는 Android 접근성 앱 (Kotlin · DataStore) | [구현·검증 기록](https://github.com/DevDooly/Thumbbridge/blob/main/docs/DEVELOPMENT.md) |
+| **[AI Playground](https://github.com/DevDooly/ai-playground)** | AI 코딩 규칙·로컬 K8s·구조화 로깅 대체 경로 실험 (Python · FastAPI · LLM Ops) | [개발 가이드](https://github.com/DevDooly/ai-playground/tree/main/llm-development) |
 
-</details>
-
-## AI와 함께 진행한 프로젝트
-
-필요한 기능과 범위를 정하고 AI와 구현·실험·문서화를 진행한 개인 프로젝트입니다. 공개 구현과 배포물, 검증 기록, 진행 중인 항목을 프로젝트별로 안내합니다.
-
-### Slivue · 슬리뷰
-
-**현재 화면에서 알림을 확인하고 답장하는 Android 앱**
-
-앱을 전환하지 않고 화면 가장자리의 패널에서 최근 알림을 확인합니다. 답장을 지원하는 앱에는 패널에서 바로 답장할 수 있고, Good Lock 제스처와도 연결합니다. Kotlin·Jetpack Compose·알림 접근·오버레이를 사용합니다.
-
-AI 에이전트용 작업 지침과 오버레이·성능·테스트·릴리스 스킬을 공개했습니다. GitHub에서 APK를 제공하며, Google Play 출시는 준비 단계입니다.
-
-[프로젝트·설치 안내](https://github.com/DevDooly/Slivue) · [릴리스](https://github.com/DevDooly/Slivue/releases) · [개발 문서](https://github.com/DevDooly/Slivue/blob/main/docs/DEVELOPMENT_REFERENCE.md) · [AI 작업 지침](https://github.com/DevDooly/Slivue/blob/main/AGENTS.md)
-
-### 모임포켓 · Moim-Pocket
-
-**계모임의 회비·장부·일정·사진을 관리하는 모바일 웹**
-
-회비 납부 현황과 입출금 장부, 일정·투표, 사진 앨범과 게시판을 한곳에서 관리합니다. 원본은 Next.js·TypeScript·Prisma·SQLite와 Docker Compose로 구성했고, 공개 데모는 Cloudflare Workers·D1·R2에서 실행합니다.
-
-가상 모임 데이터로 입장·총무 전환과 주요 기능을 체험할 수 있습니다. 공개 데모의 변경 내용은 방문자끼리 공유됩니다.
-
-[공개 데모 체험](https://moim-pocket.devdooly.workers.dev) · [프로젝트·실행 안내](https://github.com/DevDooly/moim-pocket) · [구현 소스](https://github.com/DevDooly/moim-pocket/tree/main/src) · [데이터 구조](https://github.com/DevDooly/moim-pocket/blob/main/prisma/schema.prisma)
-
-### Platform Lab · 서비스부터 플랫폼 구축까지
-
-**Java 데이터 처리, 배포·복구 사례와 서버 재구축을 연결한 개인 Lab**
-
-Java·Spring Boot·MariaDB·Kafka·Garage S3와 웹을 연결하고, Jenkins·GitHub Actions·Argo CD·K3s로 빌드·게시·배포 과정을 다뤘습니다. AI와 함께 구현·검증·문서화를 진행했으며, 기술별 설명과 실행 근거를 공개합니다.
-
-기존 Lab의 공개 사례와 별도 Ubuntu VM의 CI/CD 실행 기록이 있습니다. **새 VM 전체 설치기와 Grafana 서비스 상태·실제 로그 검증은 진행 중**입니다. 해당 작업은 [PR #309](https://github.com/DevDooly/devdooly-platform-lab/pull/309)에서 이어갑니다.
-
-[포트폴리오](https://devdooly.github.io/devdooly-platform-lab/) · [기술 문서](https://devdooly.github.io/devdooly-platform-lab/handbook/) · [소스·현재 범위](https://github.com/DevDooly/devdooly-platform-lab) · [별도 VM CI/CD 기록](https://github.com/DevDooly/devdooly-platform-lab-vm-cicd)
-
-### 협업 프로젝트 기술 아카이브 · scroll-capture-summary-tech
-
-**다중 장치 작업 실행 제어, 인계 기록 동시성 처리, 로컬 LLM 진단 검증 기록**
-
-비공개 협업 프로젝트(`scroll-capture-summary`)에서 직접 구현·개선한 백엔드·자동화 설계만 별도로 정리한 기술 문서 저장소입니다. Windows 호스트 가용 메모리 기반 병렬 실행 제어, Python·SQLite 낙관적 동시성(버전 대조·단일 트랜잭션 이력 기록), 관측된 원인 후보로 로컬 LLM 응답 스키마와 수신 검증을 제한하는 구조를 다룹니다.
-
-비공개 원본 코드는 포함하지 않고, 설계 의도·테스트 검증 범위·Mermaid 아키텍처 흐름을 중심으로 공개합니다.
-
-[기여 사례 정리](https://github.com/DevDooly/scroll-capture-summary-tech) · [아키텍처·흐름도](https://github.com/DevDooly/scroll-capture-summary-tech/blob/main/architecture.md)
-
-### 추가로 만든 도구와 실험
-
-AI 개발을 위한 도구와 함께 살펴볼 수 있는 개인 앱·실험도 모았습니다.
-
-| 프로젝트 | 목적과 현재 범위 |
-| :--- | :--- |
-| **[Thumbbridge · 썸브릿지](https://github.com/DevDooly/Thumbbridge)** | 가까운 보조 버튼으로 화면의 지정 위치를 누르는 Android 접근성 앱입니다. Kotlin·Android View·DataStore를 사용하며, [구현·검증 기록](https://github.com/DevDooly/Thumbbridge/blob/main/docs/DEVELOPMENT.md)과 개발용 debug APK를 제공합니다. |
-| **[llm-dev-cli](https://github.com/DevDooly/llm-dev-cli)** | AI 프로젝트의 초기 문서·룰셋 생성, 설정 정적 점검, 체크리스트와 로컬 대시보드를 연결합니다. Python·FastAPI CLI의 `init` · `doctor` · `status` · `view` 명령을 제공합니다. |
-| **[AI Playground](https://github.com/DevDooly/ai-playground)** | Gemini CLI·AI 코딩 규칙·로컬 Kubernetes·LLM 개발 환경을 실험합니다. [AI 게시판](https://github.com/DevDooly/ai-playground/tree/main/ai-board)과 [개발 가이드](https://github.com/DevDooly/ai-playground/tree/main/llm-development)를 포함합니다. |
-| **[Nasdaq is God](https://github.com/DevDooly/nasdaq-is-god)** | 주가 데이터의 백테스트와 뉴스·소셜 감성 분석을 함께 실험합니다. FastAPI·Flutter Web·PostgreSQL과 Gemini·Ollama를 다루며 [구현 상태](https://github.com/DevDooly/nasdaq-is-god/blob/main/PROJECT_STATUS.md)를 공개합니다. |
-| **[PyBridge](https://github.com/DevDooly/PyBridge)** | CSV 검증 API와 Python 가상환경 준비·실행·중지·점검 스크립트를 묶은 FastAPI 서버입니다. [Gemini 개발 지침](https://github.com/DevDooly/PyBridge/blob/main/GEMINI.md)을 포함합니다. |
-| **[Java UTC 구간 계산](https://github.com/DevDooly/devdooly-platform-lab/tree/main/examples/java-window-analysis)** | AI가 제안한 O(n²)·O(n log n) 구현을 합성 계약·독립 oracle·경계 테스트·JMH로 비교했습니다. [AI 활용 범위](https://github.com/DevDooly/devdooly-platform-lab/blob/main/examples/java-window-analysis/PROVENANCE.md)를 공개했고, [소유자 검토는 대기 중](https://github.com/DevDooly/devdooly-platform-lab/blob/main/docs/reviews/ai-window-owner-review.md)입니다. |
-
-**기획 단계 — [RoadWitness](https://github.com/DevDooly/road-witness)**
-
-주행 영상의 의심 장면을 검토하고 신고를 준비하는 Android·기기 내 AI 흐름을 설계했습니다. 현재 공개 범위는 기획·구조 문서·합성 예시이며, 실행 앱과 학습 모델은 준비 전입니다.
-
-### 함께 보는 저장소와 기술 기록
-
-[협업 프로젝트 기술 아카이브](https://github.com/DevDooly/scroll-capture-summary-tech) · [Spring Boot 멀티 모듈 템플릿](https://github.com/DevDooly/spring-skeleton) · [nasdaq-is-god](https://github.com/DevDooly/nasdaq-is-god) · [TIL 기술 위키](https://devdooly.github.io/TIL/) · [전체 공개 저장소](https://github.com/DevDooly?tab=repositories)
+---
 
 <p align="center">
-  <a href="#user-content-개발-역량">개발 역량으로 ↑</a>
+  <a href="#user-content-소개">맨 위로 ↑</a>
   &nbsp; · &nbsp;
-  <a href="https://devdooly.github.io/TIL/">기술 기록 읽기</a>
+  <a href="https://devdooly.github.io/TIL/">기술 위키</a>
   &nbsp; · &nbsp;
-  <a href="mailto:sunhongyi@gmail.com">sunhongyi@gmail.com</a>
+  <a href="https://github.com/DevDooly">전체 공개 저장소</a>
 </p>
