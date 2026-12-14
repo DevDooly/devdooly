@@ -64,6 +64,8 @@ Java·Spring Boot 기반 대용량 제조 데이터 ETL 서비스 개발부터 H
 
 ### 2. 협업 프로젝트 기술 아카이브 · `scroll-capture-summary-tech`
 
+**[시황 요약기 공개 데모 ↗](https://scroll-capture-summary-tech.devdooly.workers.dev/)** · 로그인 없이 가상 데이터로 시황 요약, 종목 탐색, 분산 학습 현황을 살펴볼 수 있습니다.
+
 > 비공개 협업 프로젝트에서 **본인이 직접 설계·구현한 분산 오케스트레이션·ML 런타임·협업 원장 아키텍처**만 분리해 정리한 독립 기술 포트폴리오입니다. (Python `diagrams` 아키텍처 이미지 5종 + Mermaid 시퀀스 포함)
 
 - **분산 워크플로우 오케스트레이션 (Temporal + PostgreSQL + FastAPI + Traefik + n8n)**: 인증 웹훅(`HTTP 202`) 비동기 접수, 메인 PC 타임아웃 시 서브 워커 1회 자동 폴백, 패널 해시 기반 멱등 평가 원장 및 `/webhook/*`·관리자 경로 사설망 분리 설계
