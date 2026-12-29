@@ -17,7 +17,7 @@
 ## 소개
 
 **11년차 백엔드 · 데이터 플랫폼 엔지니어 DevDooly**입니다.  
-Java·Spring Boot 기반 대용량 제조 데이터 ETL 서비스 개발부터 Hadoop·Iceberg·Trino·Kafka 데이터 플랫폼 고도화, Kubernetes·MinIO·Argo CD 기반 클라우드 네이티브 전환·운영까지 엔드투엔드로 경험했습니다.
+Java·Spring Boot로 제조 데이터를 수집하고 가공하는 서비스를 개발합니다. 실무에서 **Hadoop 클러스터 이관과 운영, Kubernetes 전환과 서비스 배포**는 모두 외부 인터넷과 분리된 **폐쇄망(Air Gap)**에서 진행했습니다.
 
 최근에는 **분산 워크플로우 오케스트레이션(Temporal·n8n)**, **로컬 LLM 기반 진단·코드 개선 파이프라인**, **검증 가능한 장애 복구 아키텍처**를 설계하고, 실무와 실험에서 확인한 근거를 코드와 기술 위키(`TIL`)로 체계화하고 있습니다.
 
@@ -30,15 +30,15 @@ Java·Spring Boot 기반 대용량 제조 데이터 ETL 서비스 개발부터 H
 | 영역 | 주요 기술 | 실무·아키텍처 오너십 |
 | :--- | :--- | :--- |
 | **Backend & JVM** | Java 21 · Spring Boot 3 · Jdbi · Reactor · Python · FastAPI | 센서·제조 데이터 ETL API 설계, Java 8→21 전환 및 Virtual Thread pinning 해결, 낙관적 동시성 제어 |
-| **Data & Messaging** | Kafka (KRaft) · Hadoop 3 · Hive · Tez · Trino · Iceberg · Spark · Airflow | Kafka 버그·파티셔너 분석 및 KRaft 전환, Hadoop 2→3 마이그레이션, Hive/ORC→Iceberg/Parquet 파이프라인 확장 |
-| **Cloud Native & Ops** | Kubernetes · Helm · MinIO · Docker · Jenkins · Argo CD · Traefik · Ansible | K8s·MinIO 전환 운영, Spring Boot Helm 차트 작성·배포, 폐쇄망 Harbor·Longhorn·EFK 구축, GitOps 파이프라인 |
+| **Data & Messaging** | Kafka (KRaft) · Hadoop 3 · Hive · Tez · Trino · Iceberg · Spark · Airflow | 폐쇄망 Hadoop 2.x → 3.x 이관, Kafka 파티셔너 분석과 KRaft 전환, Hive·ORC → Iceberg·Parquet 적재 확장 |
+| **Cloud Native & Ops** | Kubernetes · Helm · MinIO · Docker · Jenkins · Argo CD · Traefik · Ansible | 폐쇄망 Kubernetes·MinIO 전환, Helm 차트 작성, GitOps 배포 자동화, Harbor 이미지 취약점 검사 |
 | **AI & Automation** | Temporal · n8n · Ollama · LLM Guardrails · MCP · GitHub Actions | 분산 ML/LLM 워크플로우 제어, 호스트 메모리 기반 실행 제어(Admission Gate), LLM 출력 스키마·허용목록 이중 검증 |
 
 ### 실무 엔지니어링 하이라이트 (PAR 요약)
 
 - **JVM 현대화 및 동시성 안정화**: Java 8 기반 레거시 ETL 서비스를 Java 21로 전환하는 과정에서 Virtual Thread 적용 시 발생한 pinning 이슈를 원인 분석·해결해 안정적인 처리 구조를 확보했습니다.
-- **데이터 플랫폼 전환 및 처리 효율화**: Hadoop 2→3 패키지 빌드(Bigtop)·Ansible 배포로 운영 클러스터 마이그레이션을 수행하고, MapReduce→Tez 전환, Presto→Trino 전환, Kafka KRaft 적용(ZooKeeper 제거), Hive/ORC→Iceberg/Parquet·Spark Compaction 확장을 이끌었습니다.
-- **클라우드 네이티브 전환 및 GitOps 운영**: 기존 환경의 Kubernetes·MinIO 전환 이후 Spring Boot 서비스의 Helm 차트 작성, Jenkins CI·Argo CD CD 파이프라인 구성, 폐쇄망 Harbor·Longhorn·EFK 검증과 운영을 담당하고 있습니다.
+- **폐쇄망 Hadoop 이관과 데이터 처리** — Docker에서 Apache Bigtop으로 Hadoop 패키지를 빌드하고 Ansible로 배포해 운영 클러스터 이관에 참여했습니다. ORC 변환 엔진을 MapReduce에서 Tez로 바꿔 처리 시간을 줄였고, 조회 엔진은 Presto에서 Trino로 전환했습니다. Spark로 작은 파일을 병합하고 Airflow로 작업을 자동화했습니다.
+- **폐쇄망 Kubernetes 전환과 GitOps 운영** — Hadoop·HDFS 기반 환경을 Kubernetes와 MinIO로 전환하는 작업에 참여했습니다. Spring Boot 서비스의 Helm 차트를 작성하고 Jenkins와 Argo CD로 빌드와 배포를 자동화했습니다. Harbor를 구축해 이미지 취약점을 점검하고 Longhorn 볼륨 가용성과 EFK 로그 수집을 테스트했습니다.
 - **LLM 기반 레거시·알고리즘 개선**: 제조 수율 관련 수학 연산 로직을 LLM과 함께 분석해 시간복잡도를 낮추고, 레거시 시간 동기화 오류 수정 및 프로젝트 구조·코딩 스타일 표준화를 수행했습니다.
 
 ---
