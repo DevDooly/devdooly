@@ -5,6 +5,8 @@
   &nbsp; · &nbsp;
   <a href="https://moim-pocket.devdooly.workers.dev/"><strong>모임포켓 데모</strong></a>
   &nbsp; · &nbsp;
+  <a href="https://coin-autotrader.pages.dev/demo/"><strong>Orbit 데모</strong></a>
+  &nbsp; · &nbsp;
   <a href="https://devdooly.github.io/devdooly-platform-lab/"><strong>Platform Lab</strong></a>
   &nbsp; · &nbsp;
   <a href="https://devdooly.github.io/TIL/"><strong>개발 노트</strong></a>
@@ -21,6 +23,12 @@ Java 백엔드와 데이터 플랫폼을 개발하는 DevDooly입니다. 개인 
 <h3><img src="./assets/pocket.svg" width="32" height="32" align="absmiddle" alt="" /> &nbsp;<a href="https://github.com/DevDooly/moim-pocket">모임포켓</a></h3>
 
 회비가 어디에 쓰였는지, 다음 모임은 언제인지 한 화면에서 찾도록 입출금 장부와 일정·투표를 연결했습니다. [공개 데모 열기 →](https://moim-pocket.devdooly.workers.dev/)
+
+<h3><img src="./assets/orbit.svg" width="32" height="32" align="absmiddle" alt="" /> &nbsp;<a href="https://coin-autotrader.pages.dev/demo/">Orbit · 코인 선물 가상매매</a></h3>
+
+가격 방향을 맞혀도 거래 비용을 빼면 이익이 남을지 궁금했습니다. 여섯 종목을 비교해 롱·숏·관망을 결정하고, 진입부터 정리까지 수수료와 펀딩을 반영해 손익을 계산합니다. 데모에서는 가상 시세로 세 가지 상황을 재생할 수 있습니다.
+
+**소스 비공개(Private)** &nbsp;·&nbsp; [로그인 없이 데모 체험하기 →](https://coin-autotrader.pages.dev/demo/) &nbsp;·&nbsp; [과거 시세로 검증한 전략 비교](https://coin-autotrader.pages.dev/research/)
 
 <h3><img src="./assets/cli.svg" width="32" height="32" align="absmiddle" alt="" /> &nbsp;<a href="https://github.com/DevDooly/llm-dev-cli">llm-dev-cli</a></h3>
 
