@@ -51,4 +51,6 @@ Java 백엔드와 데이터 플랫폼을 개발하는 DevDooly입니다. 개인 
 
 반도체 센서 데이터 수집·가공 서비스를 Java와 Spring Boot로 개발합니다. **Hadoop과 Kubernetes 관련 실무는 모두 폐쇄망(Air Gap)에서 진행했습니다.** Hadoop 클러스터 이관에 참여하고 Kubernetes에 배포할 서비스의 Helm 차트를 작성했습니다.
 
+개인 기술 노트에는 [HDFS 노드 간 디스크 사용량을 고르게 맞추는 방법](https://github.com/DevDooly/TIL/blob/main/docs/Infrastructure/Hadoop/HDFS_Balancer.md)과 [여러 AI 에이전트의 역할을 나누는 기준](https://github.com/DevDooly/TIL/blob/main/docs/AI/Multi_Agent_Orchestrator_Architecture.md)을 정리했습니다.
+
 [상황별 MCP 선택](https://github.com/DevDooly/TIL/blob/main/docs/AI/MCP_Selection_Guide.md) &nbsp;·&nbsp; [AI가 제안한 Java 코드 검증](https://github.com/DevDooly/TIL/blob/main/docs/LLM_Development/UTC_Window_Analysis_Case.md) &nbsp;·&nbsp; [기술 위키](https://devdooly.github.io/TIL/) &nbsp;·&nbsp; [전체 저장소](https://github.com/DevDooly?tab=repositories)
