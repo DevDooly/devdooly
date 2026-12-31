@@ -4,11 +4,15 @@
 
 ## 현재 구성
 
-프로필은 픽셀 작업실을 테마로 합니다. 배너는 `assets/cover.svg`이며 상단에서 Android 앱, 모임포켓 데모, Platform Lab과 개발 노트로 이동할 수 있습니다.
+프로필은 픽셀 작업실을 테마로 합니다. 배너는 `assets/cover.svg`이며 상단에서 Android 앱, 모임포켓·Orbit·Platform Lab 데모와 개발 노트로 이동할 수 있습니다.
 
-1. **쓰다 보니 직접 만든 것들**에서는 Slivue, 모임포켓, llm-dev-cli를 소개합니다. 각 아이콘은 `assets/slivue.svg`, `assets/pocket.svg`, `assets/cli.svg`입니다. ‘다른 도구도 둘러보기’를 펼치면 ThumbBridge와 spring-skeleton을 볼 수 있습니다.
-2. **화면 뒤에서 만드는 시스템**에서는 개인 협업 프로젝트의 모델 학습·평가와 개인 실험실의 배포 복구를 구분하고, 설계 문서와 실험 기록을 연결합니다.
+1. **쓰다 보니 직접 만든 것들**에서는 Slivue, 모임포켓, Orbit, Platform Lab, llm-dev-cli를 소개합니다. 각 아이콘은 `assets/slivue.svg`, `assets/pocket.svg`, `assets/orbit.svg`, `assets/platform-lab.svg`, `assets/cli.svg`입니다. ‘다른 도구도 둘러보기’를 펼치면 ThumbBridge와 spring-skeleton을 볼 수 있습니다.
+2. **화면 뒤에서 만드는 시스템**에서는 개인 협업 프로젝트의 모델 학습·평가와 개인 실험실의 노드 장애와 저장소 복구를 구분하고, 설계 문서와 실험 기록을 연결합니다.
 3. **일할 때는**에서 반도체 센서 데이터 처리와 Java·Spring Boot 백엔드 경험을 소개합니다. Hadoop과 Kubernetes 실무는 모두 폐쇄망(Air Gap)에서 진행했습니다.
+
+## Platform Lab 공개 데모
+
+[Cloudflare 데모](https://devdooly-platform-lab.devdooly.workers.dev/)는 저장된 합성 센서 데이터와 격리된 K3s 가상 머신 세 대에서 얻은 [실험 기록](https://github.com/DevDooly/devdooly-platform-lab/blob/main/rebuild/docs/VALIDATION.md)을 보여 줍니다. 프로필에서는 [입력 비교](https://devdooly-platform-lab.devdooly.workers.dev/#compare)와 [노드 복구](https://devdooly-platform-lab.devdooly.workers.dev/#platform)를 직접 연결합니다. 실제 회사 데이터, 운영 클러스터, 실시간 제어 기능은 포함하지 않습니다. 저장소 복구 사례의 근거는 [첫 실행](https://github.com/DevDooly/devdooly-platform-lab/actions/runs/52861493666)과 [복구 절차 적용 후 실행](https://github.com/DevDooly/devdooly-platform-lab/actions/runs/52863605123)입니다.
 
 ## 2026-11-23 확인한 소개 근거
 
